@@ -497,7 +497,6 @@ export default {
           querySelector: '.mermaid',
         })
       } else if (attempts < 50) {
-        console.log('Not yet!', attempts)
         // if mermaid not loaded, retry recursively up to 50 times (5 seconds)
         setTimeout(() => this.initMermaid(attempts + 1), 100)
       } else {
