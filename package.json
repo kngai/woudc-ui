@@ -1,6 +1,6 @@
 {
   "name": "woudc-ui",
-  "version": "2.3.3",
+  "version": "2.4.0",
   "description": "The World Ozone and Ultraviolet Radiation Data Centre (WOUDC) is one of six World Data Centres which are part of the Global Atmosphere Watch (GAW) programme of the World Meteorological Organization (WMO).  WOUDC contains ozone and UV radiation data measured by instruments located on ground-based, shipborne or airborne platforms.",
   "author": "Kevin Ngai",
   "homepage": "https://github.com/woudc/woudc-ui",
@@ -15,8 +15,7 @@
     "start": "nuxt start",
     "generate": "nuxt generate",
     "lint": "eslint --ext .js,.vue --ignore-path .gitignore .",
-    "lintfix": "eslint --fix --ext .js,.vue --ignore-path .gitignore .",
-    "cypress:open": "cypress open"
+    "lintfix": "eslint --fix --ext .js,.vue --ignore-path .gitignore ."
   },
   "lint-staged": {
     "*.{js,vue}": "eslint"
@@ -25,6 +24,9 @@
     "hooks": {
       "pre-commit": "lint-staged"
     }
+  },
+  "engines": {
+    "node": ">=18 <19"
   },
   "dependencies": {
     "@nuxtjs/axios": "^5.12.0",
@@ -51,7 +53,6 @@
     "@nuxtjs/google-fonts": "^1.3.0",
     "@nuxtjs/sitemap": "^2.4.0",
     "@nuxtjs/vuetify": "^1.12.3",
-    "cypress": "^9.7.0",
     "eslint": "^8.10.0",
     "eslint-config-prettier": "^8.5.0",
     "eslint-plugin-nuxt": "^3.1.0",
@@ -60,6 +61,7 @@
     "husky": "^2.7.0",
     "lint-staged": "^12.0.2",
     "prettier": "^2.6.2",
-    "sass-loader": "^10.4.1"
+    "sass-loader": "^10.4.1",
+    "webpack": "4.47.0"
   }
 }

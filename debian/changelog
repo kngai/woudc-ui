@@ -1,3 +1,16 @@
+woudc-ui (2.4.0) jammy; urgency=medium
+
+  * Redesigned WOUDC homepage
+  * Added a data usage policy section to the Data Access page
+  * Added GeoJSON and CSV download buttons for stations and contributors list page
+  * Refactored Contributors and Stations page filter to apply automatically on selection
+  * Added a max offset rule for WOUDC-API usage
+  * Added env variables for WAF and API URL
+  * Updating wording of MQTT Data nodification section in Dataset Information page
+  * Added engines.node for 18.x in package.json
+
+ -- Kevin Ngai <kevin.ngai@ec.gc.ca>  Mon, 30 Nov 2026 22:18:00 +0000
+
 woudc-ui (2.3.3) jammy; urgency=medium
 
   * Fix data access page not rendering mermaid chart when navigated
