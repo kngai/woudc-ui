@@ -27,7 +27,7 @@
 #
 # =================================================================
 
-BASEDIR=/data/web/gods/htdocs/woudc-2.0/nightly
+BASEDIR=/data/web/woudc-ui-nightly
 GITREPO=https://github.com/woudc/woudc-ui.git
 DAYSTOKEEP=7
 

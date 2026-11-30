@@ -771,12 +771,13 @@
       "best_practice_user_agent": "Add a meaningful HTTP User-Agent header to HTTP requests",
       "best_practice_no_cache": "Ensure there is no usage of 'no-cache' headers in HTTP requests, such as 'Cache-Control: no-cache' and 'Pragma: no-cache'",
       "best_practice_review_logs": "Review application logs to ensure valid requests are made and expected workflow is correctly implemented",
-      "usage_rules_for_woudc_api": "Usage rules for WOUDC API",
-      "usage_bulk": "Bulk and batch retrieval of WOUDC API collections is prohibited. WOUDC reserves the right to block applications implementing this behaviour",
+      "usage_rules_for_woudc_api": "Usage rules for WOUDC API:",
+      "usage_bulk": "Bulk and batch retrieval of WOUDC API collections is prohibited",
       "woudc_api_workflow": "For WOUDC API data-specific workflows, queryables should be used to retrieve smaller JSON/CSV payloads",
       "usage_policy_updates": "Service usage policy updates",
       "usage_policy_subject_to_change": "This policy is subject to change to ensure quality of service for WOUDC data users. Updates will be communicated via the {news} and emails to WOUDC data contributors.",
-      "news_page": "news"
+      "news_page": "news",
+      "offset_limit": "Requests with an offset parameter of 500000 or greater are prohibited"
     },
     "explore": {
       "bbox": {
@@ -1419,7 +1420,8 @@
         "dataRecords": "View our data records",
         "instruments": "View our instruments",
         "contributors": "View our contributors"
-      }}
+      }
+    }
   },
   "news": {
     "blurb": "Data centre news, updates and notifications",

@@ -770,13 +770,14 @@
       "best_practices": "Pratiques exemplaires :",
       "best_practice_user_agent": "Ajouter un entête HTTP Agent-Utilisateur (HTTP User-Agent) significatif aux requêtes HTTP",
       "best_practice_review_logs": "Examiner les registres d'application (logs) pour s'assurer que des demandes valides sont faites et que le flux de travail attendu est correctement mis en oeuvre",
-      "usage_rules_for_woudc_api": "Règles d'utilisation des services de l'API du WOUDC",
-      "usage_bulk": "La récupération en masse ou par lots des collections de l'API WOUDC est interdite. WOUDC se réserve le droit de bloquer les applications implémentant ce comportement",
-      "woudc_api_workflow": "Pour les flux spécifiques aux données de l'API WOUDC, il convient d'utiliser des « queryables » afin de récupérer des données JSON/CSV plus petites.",
+      "usage_rules_for_woudc_api": "Règles d'utilisation des services de l'API du WOUDC :",
+      "usage_bulk": "La récupération en masse et par lots des collections de l'API WOUDC est interdite",
+      "woudc_api_workflow": "Pour les flux spécifiques aux données de l'API WOUDC, il convient d'utiliser des « queryables » afin de récupérer des données JSON/CSV plus petites",
       "usage_policy_updates": "Mise à jour de la politique d'utilisation des services",
       "usage_policy_subject_to_change": "Cette politique est sujet à changement afin de garantir la qualité du service pour les utilisateurs des données du WOUDC. Les mises à jour seront communiquées via les {news} et par courriel aux contributeurs de données du WOUDC.",
       "news_page": "nouvelles",
-      "usage_limit_revoke": "Toute utilisation régulière dépassant cette limite pourrait entraîner une limitation ou une suppression de votre accès et/ou de celui de votre application"
+      "usage_limit_revoke": "Toute utilisation régulière dépassant cette limite pourrait entraîner une limitation ou une suppression de votre accès et/ou de celui de votre application",
+      "offset_limit": "Les requêtes dont le paramètre « offset » est égal ou supérieur à 500 000 sont interdites."
     },
     "explore": {
       "bbox": {

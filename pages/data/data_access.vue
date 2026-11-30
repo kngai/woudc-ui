@@ -206,17 +206,19 @@
       </v-list>
     </v-card>
 
-    <h3>{{ $t('data.access.usage_policy') }}</h3>
+    <h2 id="usage-policy">{{ $t('data.access.usage_policy') }}</h2>
 
-    <h4>{{ $t('data.access.acceptable_rules') }}</h4>
+    <h3 id="acceptable-rules">{{ $t('data.access.acceptable_rules') }}</h3>
 
     <p>{{ $t('data.access.obective_of_usage') }}</p>
 
-    <h4>{{ $t('data.access.usage_rules_and_best_practices') }}</h4>
+    <h3 id="data-access-usage-rules-and-best-practices">
+      {{ $t('data.access.usage_rules_and_best_practices') }}
+    </h3>
 
-    <p>
+    <h4>
       {{ $t('data.access.usage_limits') }}
-    </p>
+    </h4>
 
     <ul class="mb-4">
       <i18n path="data.access.usage_limit_1_per_second" tag="li">
@@ -229,9 +231,9 @@
       <li>{{ $t('data.access.usage_limit_revoke') }}</li>
     </ul>
 
-    <p>
+    <h4 id="best-practices">
       {{ $t('data.access.best_practices') }}
-    </p>
+    </h4>
 
     <ul class="mb-4">
       <i18n path="data.access.best_practice_review" tag="li">
@@ -249,16 +251,19 @@
       <li>{{ $t('data.access.best_practice_review_logs') }}</li>
     </ul>
 
-    <p>
+    <h4 id="usage-rules-for-woudc-api">
       {{ $t('data.access.usage_rules_for_woudc_api') }}
-    </p>
+    </h4>
 
     <ul class="mb-4">
       <li>{{ $t('data.access.usage_bulk') }}</li>
+      <li>{{ $t('data.access.offset_limit') }}</li>
       <li>{{ $t('data.access.woudc_api_workflow') }}</li>
     </ul>
 
-    <h3>{{ $t('data.access.usage_policy_updates') }}</h3>
+    <h3 id="usage-policy-updates">
+      {{ $t('data.access.usage_policy_updates') }}
+    </h3>
 
     <i18n path="data.access.usage_policy_subject_to_change" tag="p">
       <template #news>
